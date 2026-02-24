@@ -1,0 +1,18 @@
+#footer{width:100%; display: table; overflow: hidden; margin-top:50px; background: #ffce00; font-family: 'NanumSquareRoundR';} /* 푸터 */
+  .footer_wrap1{width: 1200px; display: table; overflow: hidden; margin: 0 auto;}
+  .footertext{width: 400px; height: 162px; float: left; margin-top: 55px;}
+  .footertext > h2{font-size: 11pt;}
+  .footer_left_text{line-height: 20px; box-sizing: border-box;}
+    .footer_left_text > p > b{font-size: 22pt; line-height: 30px;}
+  .footer_center_text{line-height: 20px; box-sizing: border-box;}
+    .footer_center_text > p{font-size: 13pt; font-weight: 700; margin-top: 40px;}
+    .footer_center_text > p > b{font-size: 22pt; line-height: 30px;}
+  .footer_right_text{line-height: 20px; box-sizing: border-box;}
+    .notice_title > li{font-size: 11pt; list-style: disc; margin-left: 20px;}
+    .notice_title > li:hover > a{text-decoration: underline;}
+  .footer_wrap2{width: 100%; display: table; overflow: hidden; border-top: 1px solid #f0c200;}
+  .click{width: 400px; display: table; overflow: hidden; margin: 0 auto;}
+    .click > li > a{float: left; font-size: 9pt; margin: 20px 22px;}
+    .click > li:hover > a{text-decoration: underline;}
+  .footer_bottom{width: 1200px; display: table; overflow: hidden; margin: 0 auto 20px auto;}
+  .footer_bottom > p{text-align: center; line-height: 18px; font-size: 10pt;}

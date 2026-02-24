@@ -1,0 +1,78 @@
+@font-face{
+font-family: "Jalnan";
+src: url("../font/Jalnan.eot") format('embedded-opentype'),
+url("../font/Jalnan.ttf") format("woff"),
+url("../font/Jalnan.woff") format('truetype');
+}
+@font-face{
+font-family: "SCDream3";
+src: url("../font/SCDream3.eot") format('embedded-opentype'),
+url("../font/SCDream3.ttf") format("woff"),
+url("../font/SCDream3.woff") format('truetype');
+}
+@font-face{
+font-family: "NanumSquareRoundR";
+src: url("../font/NanumSquareRoundR.eot") format('embedded-opentype'),
+url("../font/NanumSquareRoundR.ttf") format("woff"),
+url("../font/NanumSquareRoundR.woff") format('truetype');
+}
+
+#banner_wrap{width: 1200px; height: 525px; margin: 0 auto; position: relative; overflow: hidden;}
+.banner{width: 4800px; height: 525px; margin-left: -1200px;}
+  .banner > li{width: 1200px; height: 525px; float: left;}
+.button > li{width: 71px; height: 71px; position: absolute; top: 227px; z-index: 150; cursor: pointer; background: transparent;}
+#prev1{background-image: url('../main-img/button1.png'); left: 15px;}
+#next1{background-image: url('../main-img/button2.png'); right: 15px;}
+  .button > li:hover{opacity: 0.8; cursor: pointer;}
+.bullet{position: absolute; z-index: 150;
+        left: 50%; bottom: 15px; transform: translateX(-50%); cursor: pointer;}
+.bullet > li{width: 16px; height: 16px; border-radius: 8px; float: left; margin: 0 10px; background: #c5c5c5;}
+.bullet > li.here{background: #fff;}
+
+#contents1{width: 1200px; display: table; overflow: hidden; margin: 32px auto 0 auto;}
+.click_wrap{width: 100%; height: 80px;}
+.click_box{width: 312px; height: 80px; margin: 0 auto;}
+.click_box > p{font-family: 'NanumSquareRoundR'; font-size: 14px; text-align: center; letter-spacing: 0.5px; font-weight: 700;}
+.click_box > p > img{margin-top: 13px;}
+.click_box > p > a{width: 100px; display: table; overflow: hidden; font-family: 'Jalnan'; float: left; font-size: 18pt; text-align: center; margin-top: 35px; color: #333;}
+.click_box > p > a:first-child{margin-left: 6px;}
+.click_box > p > a:last-child{margin-right: 6px;}
+.click_box > p > a:hover{color: #ffce00;}
+.line{margin: 0 auto; width: 1200px; height: 3px; opacity: 0.1;}
+
+#contents2{width: 1200px; height: 430px; margin: 0 auto 80px auto;} /* 최근 조회수 증가 상품 */
+.top_contents{width: 1038px; height: 100%; margin: 0 81px; padding-top: 61px; box-sizing: border-box; overflow: hidden;} /* 위 여백 65px */
+.tcon_wrap{width: 2208px; display: table; overflow: hidden; margin-top: 10px; margin-left: 0px;}
+#contents2 button{width: 51px; height: 51px; cursor: pointer; background: transparent; float: left;}
+button#prev2{background-image: url('../main-img/button3.png'); float: left; margin-top: 230px;}
+button#next2{background-image: url('../main-img/button4.png'); float: right; margin-top: -203px;}
+.tcon{width: 210px; display: table; overflow: hidden; float: left; margin-right: 66px;}
+.top_contents > p{font-family: 'SCDream3'; font-size: 11pt; text-align: center; font-weight: 900;}
+.top_contents > p > b{font-family: 'SCDream3'; font-size: 20pt; padding-top: 0;}
+.tcon > figure{float: left;}
+.tcon > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 15px; /* 최근 조회수 증가 상품 글자 */
+                   font-family: 'NanumSquareRoundR'; font-size: 11pt; line-height: 20px; text-align: right;}
+.tcon > figcaption > img{margin: 3px 5px;}
+.tcon > img{width: 208px; height: 248px; border: 1px solid #eeeeee;}
+.tcon:hover > img{opacity: 0.7;}
+
+#contents3{width: 1200px; height: 677px; margin: 0 auto;} /* 위 여백 49px , 텍스트 박스 위 간격 15px 텍스트박스 312 * 50 텍스트랑 박스 간격 12 */
+.bottom_contents{width: 1200px; height: 677px;} /* 판매순위 top 10 */
+.bcon1{width: 210px; display: table; overflow: hidden; margin-right: 36px; float: left;}
+.bcon1 > img{width: 209px; height: 209px; border: 1px solid #eeeeee;}
+.bcon1 > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 10px; /* 판매순위10 글자 */
+                        font-family: 'NanumSquareRoundR'; font-size: 10pt; line-height: 20px; text-align: right;}
+.bcon1:hover > img{opacity: 0.7;}
+.bcon2{width: 210px; display: table; overflow: hidden; margin-right: 36px; float: left;}
+.bcon2 > img{width: 209px; height: 209px; border: 1px solid #eeeeee;}
+.bcon2 > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 10px; /* 판매순위10 글자 */
+                        font-family: 'NanumSquareRoundR'; font-size: 10pt; line-height: 20px; text-align: right;}
+.bcon2:hover > img{opacity: 0.7;}
+.bottom_contents > p{font-family: 'SCDream3'; font-size: 11pt; text-align: center; font-weight: 900;}
+.bottom_contents > p > b{font-family: 'SCDream3'; font-size: 20pt;}
+.bt{padding-top: 20px; box-sizing: border-box;}
+.b_box5{margin-right: 0;}
+.bb{margin-top: 40px; float: left;} /* 판매순위 top 10 아래 여백 */
+.b_box10{margin-right: 0;}
+
+.clear{clear: both;}

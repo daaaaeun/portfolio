@@ -1,0 +1,49 @@
+#header{width: 1400px; height: 140px; margin: 0 auto; font-family: 'GyeonggiTitle_Light';} /* 헤더 틀 (로그인 등 + 메뉴바) */
+.utility_wrap{width: 1400px; height: 60px;} /* 로그인 회원가입... */
+.util{float: right; font-size: 14pt; font-weight: 600; color: #333;}
+  .util > li{float: left; margin-right: 20px; line-height: 65px;}
+  .util > li:last-child{margin-right: 0;}
+button#lang_go{width: 40px; height: 27px; background: #fff; border: 1px solid #888; margin-top: 18px; text-align: center; padding-bottom: 5px; font-weight: 600;}
+select.lang_list{margin-top: 17px; font-weight: 600;}
+.menu_wrap{width: 1400px; height: 80px; margin: 0 auto; color: #333;} /* 로고 + 메뉴바 */
+.logo{width: 140px; height: 80px; float: left;}
+  .logo > a > img{width: 130px; height: 36px; margin: 22px 5px;}
+.gnb{width: 700px; height: 24px; float: right; margin-top: 28px;}
+  .gnb > li{width: 100px; height: 24px; float: left; font-size: 20pt; text-align: right; cursor: pointer; font-weight: 600; margin-right: 50px;}
+  .gnb > li:last-child{margin-right: 0;}
+  .gnb > li:hover{color: #636363;}
+
+.sub_wrap{width: 1400px; display: table; overflow: hidden; margin: 0 auto; background: #fff; z-index: 1000; position: absolute; top: 140px; font-family: 'NanumSquareRoundR';}
+.sub_menu_title > li{width: 180px; display: table; overflow: hidden; line-height: 60px;}
+
+.sub_wrap1 > .sub_title{width: 220px; height: 100%; background: #0f185f; line-height: 180px; float: left; text-align: center; font-size: 20pt; font-family: 'BMHANNAAir'; color: #fff;}
+.sub_wrap1 > .sub_wrap_right{width: 1180px; float: left;}
+.sub_wrap1 > .sub_wrap_right > .sub_menu_title{width: 180px; height: 100%; background: #282f62; font-size: 13pt; padding-left: 10px; box-sizing: border-box; color: #fff; float: left;}
+.sub_wrap1 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list{width: 1000px; float: left; margin-top: -43px; margin-left: 180px; color: #333; font-size: 12pt; font-weight: 600;}
+.sub_wrap1 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list > li > a{float: left; margin-right: 30px;}
+
+.sub_wrap2 > .sub_title{width: 220px; height: 100%; background: #810909; line-height: 314px; float: left; text-align: center; font-size: 20pt; font-family: 'BMHANNAAir'; color: #fff;}
+.sub_wrap2 > .sub_wrap_right{width: 1180px; float: left;}
+.sub_wrap2 > .sub_wrap_right > .sub_menu_title{width: 180px; height: 100%; background: #7f2424; font-size: 13pt; padding-left: 10px; box-sizing: border-box; color: #fff; float: left;}
+.sub_wrap2 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list{width: 1000px; float: left; margin-top: -43px; margin-left: 180px; color: #333; font-size: 12pt; font-weight: 600;}
+.sub_wrap2 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list > li > a{float: left; margin-right: 30px;}
+
+.sub_wrap3 > .sub_title{width: 220px; height: 100%; background: #1c6279; line-height: 399px; float: left; text-align: center; font-size: 20pt; font-family: 'BMHANNAAir'; color: #fff;}
+.sub_wrap3 > .sub_wrap_right{width: 1180px; float: left;}
+.sub_wrap3 > .sub_wrap_right > .sub_menu_title{width: 180px; height: 100%; background: #2b697d; font-size: 13pt; padding-left: 10px; box-sizing: border-box; color: #fff; float: left;}
+.sub_wrap3 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list{width: 1000px; float: left; margin-top: -43px; margin-left: 180px; color: #333; font-size: 12pt; font-weight: 600;}
+.sub_wrap3 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list > li > a{float: left; margin-right: 30px;}
+
+.sub_wrap4 > .sub_title{width: 220px; height: 100%; background: #447926; line-height: 367px; float: left; text-align: center; font-size: 20pt; font-family: 'BMHANNAAir'; color: #fff;}
+.sub_wrap4 > .sub_wrap_right{width: 1180px; float: left;}
+.sub_wrap4 > .sub_wrap_right > .sub_menu_title{width: 180px; height: 100%; background: #557b40; font-size: 13pt; padding-left: 10px; box-sizing: border-box; color: #fff; float: left;}
+.sub_wrap4 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list{width: 1000px; float: left; margin-top: -43px; margin-left: 180px; color: #333; font-size: 12pt; font-weight: 600;}
+.sub_wrap4 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list > li > a{float: left; margin-right: 30px;}
+
+.sub_wrap5 > .sub_title{width: 220px; height: 100%; background: #918b22; line-height: 180px; float: left; text-align: center; font-size: 20pt; font-family: 'BMHANNAAir'; color: #fff;}
+.sub_wrap5 > .sub_wrap_right{width: 1180px; float: left;}
+.sub_wrap5 > .sub_wrap_right > .sub_menu_title{width: 180px; height: 100%; background: #928e49; font-size: 13pt; padding-left: 10px; box-sizing: border-box; color: #fff; float: left;}
+.sub_wrap5 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list{width: 1000px; float: left; margin-top: -43px; margin-left: 180px; color: #333; font-size: 12pt; font-weight: 600;}
+.sub_wrap5 > .sub_wrap_right > .sub_menu_title > li > .sub_menu_list > li > a{float: left; margin-right: 30px;}
+
+.sub_wrap{display: none;}

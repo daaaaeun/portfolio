@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/substyle.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <script src="script/jquery-ui-1.10.3.custom.min.js"></script>
+    <script src="script/subscript.js"></script>
+    <title>용인시청 서브페이지</title>
+    <style media="screen">
+    </style>
+    <script type="text/javascript">
+    </script>
+  </head>
+  <body>
+    <div id="header"> <!-- 로그인 등 + 메뉴바 -->
+      <div class="utility_wrap">
+        <ul class="util">
+          <li> <a href="#">로그인</a> </li>
+          <li> <a href="#">회원가입</a> </li>
+          <li> <a href="#">사이트맵</a> </li>
+          <select class="lang_list" name="">
+            <option value="">  KOREA</option>
+            <option value="">  ENGLISH</option>
+            <option value="">  JAPANESE</option>
+            <option value="">  CHINESE</option>
+          </select>
+          <button type="button" name="button" id="lang_go"> GO </button>
+        </ul> <!-- util end -->
+      </div> <!-- utility_wrap end -->
+
+      <div class="clear">
+
+      </div>
+
+      <div class="menu_wrap"> <!-- 로고 + 메뉴 -->
+        <div class="logo">
+          <a href="index.html"> <img src="images/logo.png" alt="로고"> </a>
+        </div> <!-- logo end -->
+        <ul class="gnb">
+          <li>용인소식</li>
+          <li>민원안내</li>
+          <li>정보공개</li>
+          <li>시민참여</li>
+          <li>용인소개</li>
+        </ul>
+
+        <div class="sub_wrap sub_wrap1"> <!-- 서브 메뉴 -->
+          <div class="sub_title">용인소식</div>
+          <div class="sub_wrap_right">
+            <ul class="sub_menu_title">
+              <li> <a href="#"> 새소식 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 시정소식 </a> </li>
+                  <li> <a href="#"> 도정소식 </a> </li>
+                  <li> <a href="#"> 보도자료 </a> </li>
+                  <li> <a href="#"> 문화행사/공연 </a> </li>
+                  <li> <a href="#"> 채용/시험정보 </a> </li>
+                  <li> <a href="#"> 코로나19 관련소식 </a> </li>
+                  <li> <a href="#"> 공모전 작품 갤러리 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 입법예고/공고 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 입법예고 </a> </li>
+                  <li> <a href="#"> 고시공고 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 입찰계약정보 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 입찰공고 </a> </li>
+                  <li> <a href="#"> 수의계약내역 공개방 </a> </li>
+                  <li> <a href="#"> 용인시 계약정보공개 시스템 </a> </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div> <!-- sub_wrap1 end -->
+
+        <div class="sub_wrap sub_wrap2"> <!-- 서브 메뉴 -->
+          <div class="sub_title">민원안내</div>
+          <div class="sub_wrap_right">
+            <ul class="sub_menu_title">
+              <li> <a href="#"> 종합민원안내 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 무인민원발급창구안내 </a> </li>
+                  <li> <a href="#"> 어디서나민원안내 </a> </li>
+                  <li> <a href="#"> 주민등록민원안내 </a> </li>
+                  <li> <a href="#"> 민원1회 방문제 </a> </li>
+                  <li> <a href="#"> 군부대 민원안내 </a> </li>
+                  <li> <a href="#"> 정보통신공사 사용전검사 </a> </li>
+                  <li> <a href="#"> 공공요금 모아보기 </a> </li>
+                  <li> <a href="#"> 해피 민원창구 운영 </a> </li>
+                  <li> <a href="#"> 폐업신고 원스톱서비스 </a> </li>
+                  <li> <a href="#"> 민원안내 콜센터 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 세금정보 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 여권민원실 안내 </a> </li>
+                  <li> <a href="#"> 여권개요 및 유의사항 </a> </li>
+                  <li> <a href="#"> 여권사진 규정 안내 </a> </li>
+                  <li> <a href="#"> 여권구비서류 </a> </li>
+                  <li> <a href="#"> 여권발급수수료 </a> </li>
+                  <li> <a href="#"> 여권수령방법 및 여권 발급기한 </a> </li>
+                  <li> <a href="#"> 여권보관, 반납 및 습득 </a> </li>
+                  <li> <a href="#"> 여권신청 관련서식 </a> </li>
+                  <li> <a href="#"> 목요 야간여권민원실 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 여권사무 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 지방세 </a> </li>
+                  <li> <a href="#"> 세외수입 </a> </li>
+                  <li> <a href="#"> 납부안내 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 민원편람/서식 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 민원편람 </a> </li>
+                  <li> <a href="#"> 민원서식 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 민원신청 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 민원신청 바로가기 </a> </li>
+                  <li> <a href="#"> 민원24 </a> </li>
+                  <li> <a href="#"> 온라인 행정심판청구 </a> </li>
+                  <li> <a href="#"> 안전신문고 </a> </li>
+                  <li> <a href="#"> 민원사전상담/예약 </a> </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div> <!-- sub_wrap2 end -->
+
+        <div class="sub_wrap sub_wrap3"> <!-- 서브 메뉴 -->
+          <div class="sub_title">정보공개</div>
+          <div class="sub_wrap_right">
+            <ul class="sub_menu_title">
+              <li> <a href="#"> 시정정보 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 용인시보 </a> </li>
+                  <li> <a href="#"> 용인시정백서 </a> </li>
+                  <li> <a href="#"> 용인시 주요업무보고 </a> </li>
+                  <li> <a href="#"> 중기 시정운영 계획 </a> </li>
+                  <li> <a href="#"> 자치법규 </a> </li>
+                  <li> <a href="#"> 정책실명제 </a> </li>
+                  <li> <a href="#"> 달라지는 행정제도 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 행정정보공개 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 사전정보공표 </a> </li>
+                  <li> <a href="#"> 공공와이파이 설치 현황 </a> </li>
+                  <li> <a href="#"> 정보공개제도 </a> </li>
+                  <li> <a href="#"> 정보공개청구 바로가기 </a> </li>
+                  <li> <a href="#"> 비공개 대상정보 세부기준 </a> </li>
+                  <li> <a href="#"> 공공데이터개방 </a> </li>
+                  <li> <a href="#"> 지방행정데이터개방 </a> </li>
+                  <li> <a href="#"> 공유재산정보공개 </a> </li>
+                  <li> <a href="#"> 업무추진비공개 </a> </li>
+                  <li> <a href="#"> 인허가 처리 이력 </a> </li>
+                  <li> <a href="#"> 조직운영 핵심지표(5대) 공개 </a> </li>
+                  <li> <a href="#"> 용역과제 결과공개 </a> </li>
+                  <li> <a href="#"> 개인정보 위탁현황 </a> </li>
+                  <li> <a href="#"> 개인정보 목적외 이용 및 제3자 제공 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 재정운영현황 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 예산서 안내 </a> </li>
+                  <li> <a href="#"> 예산서공개 </a> </li>
+                  <li> <a href="#"> 결산서공개 </a> </li>
+                  <li> <a href="#"> 재정공시 </a> </li>
+                  <li> <a href="#"> 중기지방재정계획 </a> </li>
+                  <li> <a href="#"> 지방재정투자사업 </a> </li>
+                  <li> <a href="#"> 세입세출예산공개 </a> </li>
+                  <li> <a href="#"> 기금운용계획 </a> </li>
+                  <li> <a href="#"> 채무관리계획 </a> </li>
+                  <li> <a href="#"> 예산 성과계획서 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 감사 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 열린감사 </a> </li>
+                  <li> <a href="#"> 청렴용인 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 공공시설물 예약 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 컨벤션홀 </a> </li>
+                  <li> <a href="#"> 시청사 1층광장 </a> </li>
+                  <li> <a href="#"> 체육시설예약 </a> </li>
+                </ul>
+              </li>
+              <li> <a href="#"> 공공체육시설 </a>
+                <ul class="sub_menu_list">
+                  <li> <a href="#"> 공공체육시설 로드맵 </a> </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+        </div> <!-- sub_wrap3 end -->
+
+          <div class="sub_wrap sub_wrap4"> <!-- 서브 메뉴 -->
+            <div class="sub_title">시민참여</div>
+            <div class="sub_wrap_right">
+              <ul class="sub_menu_title">
+                <li> <a href="#"> 시민신고센터 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 칭찬합니다 </a> </li>
+                    <li> <a href="#"> 불법 사금융 피해 신고센터 </a> </li>
+                    <li> <a href="#"> 공직자부조리신고 </a> </li>
+                    <li> <a href="#"> 부정불량식품신고 </a> </li>
+                    <li> <a href="#"> 예산낭비신고 </a> </li>
+                    <li> <a href="#"> 부동산불법중개행위신고 </a> </li>
+                    <li> <a href="#"> 부동산불법거래신고 </a> </li>
+                    <li> <a href="#"> 공익신고센터 </a> </li>
+                    <li> <a href="#"> 민원모니터 </a> </li>
+                    <li> <a href="#"> 청렴시민감사관 </a> </li>
+                    <li> <a href="#"> 청탁금지법 신고 </a> </li>
+                    <li> <a href="#"> 지방세 탈루/체납자의 은닉재산 신고 </a> </li>
+                    <li> <a href="#"> 옴부즈만 게시판 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 주민참여예산 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 제도안내 </a> </li>
+                    <li> <a href="#"> 운영계획 </a> </li>
+                    <li> <a href="#"> 관련법령 </a> </li>
+                    <li> <a href="#"> 주민참여예산기구 </a> </li>
+                    <li> <a href="#"> 주민참여예산 토론방 </a> </li>
+                    <li> <a href="#"> 예산편성에 바란다 </a> </li>
+                    <li> <a href="#"> 예산의이해 </a> </li>
+                    <li> <a href="#"> 공지사항 </a> </li>
+                    <li> <a href="#"> 자료실 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 시민제안/토론 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 시민제안 </a> </li>
+                    <li> <a href="#"> 설문조사 </a> </li>
+                    <li> <a href="#"> 자유발언대 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 온라인신청접수 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 교복지원금 신청 </a> </li>
+                    <li> <a href="#"> 실내 라돈측정기 대여신청 </a> </li>
+                    <li> <a href="#"> 인성캠프 </a> </li>
+                    <li> <a href="#"> 용인시 코로나19 인터넷 지킴이 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 규제개혁 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 규제개혁이란 </a> </li>
+                    <li> <a href="#"> 행정규제등록현황 </a> </li>
+                    <li> <a href="#"> 용인시규제신고센터 </a> </li>
+                    <li> <a href="#"> 알림 및 자료실 </a> </li>
+                    <li> <a href="#"> 적극행정 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 민관협치 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 제도안내 </a> </li>
+                    <li> <a href="#"> 주요사업 </a> </li>
+                    <li> <a href="#"> 공지사항 </a> </li>
+                    <li> <a href="#"> 자료실 </a> </li>
+                    <li> <a href="#"> 시민소통방 </a> </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div> <!-- sub_wrap4 end -->
+
+          <div class="sub_wrap sub_wrap5"> <!-- 서브 메뉴 -->
+            <div class="sub_title">용인소개</div>
+            <div class="sub_wrap_right">
+              <ul class="sub_menu_title">
+                <li> <a href="#"> 시청안내 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 조직도 및 업무안내 </a> </li>
+                    <li> <a href="#"> 부서별 팩스번호 안내 </a> </li>
+                    <li> <a href="#"> 청사안내 </a> </li>
+                    <li> <a href="#"> 찾아오시는 길 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 용인시 소개 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 역사와 연혁 </a> </li>
+                    <li> <a href="#"> 지명유래 </a> </li>
+                    <li> <a href="#"> 용인의 상징 </a> </li>
+                    <li> <a href="#"> 시민헌장 </a> </li>
+                    <li> <a href="#"> 용인애향가 </a> </li>
+                    <li> <a href="#"> 행정안내도 </a> </li>
+                    <li> <a href="#"> 용인시 CI </a> </li>
+                    <li> <a href="#"> 용인시민카드 </a> </li>
+                    <li> <a href="#"> 용인시 관광 홍보대사 판다 </a> </li>
+                  </ul>
+                </li>
+                <li> <a href="#"> 용인시현황 </a>
+                  <ul class="sub_menu_list">
+                    <li> <a href="#"> 기본현황 </a> </li>
+                    <li> <a href="#"> 재정규모 </a> </li>
+                    <li> <a href="#"> 지역특성 </a> </li>
+                    <li> <a href="#"> 문화재현황 </a> </li>
+                    <li> <a href="#"> 수상내역 </a> </li>
+                    <li> <a href="#"> 자매도시 (국내. 해외) </a> </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div> <!-- sub_wrap4 end -->
+      </div> <!-- menu_wrap end -->
+    </div> <!-- header end -->
+
+    <div id="contents"> <!-- 콘텐츠 영역 -->
+      <div class="background_box">
+      </div> <!-- background_box end -->
+      <div class="main_center1">
+        <div class="con_main_title">
+          분야별<br>정보
+        </div> <!-- con_main_title end -->
+        <div class="con_sub_title">
+          긴급지원
+        <div class="sns_icon">
+          <a href="#"> <img src="img/sns_icon1.png" alt="sns1"> </a>
+          <a href="#"> <img src="img/sns_icon2.png" alt="sns2"> </a>
+          <a href="#"> <img src="img/sns_icon3.png" alt="sns3"> </a>
+        </div> <!-- sns_icon end -->
+        </div> <!-- con_sub_title end -->
+        <div class="sub_nav">
+          <p> <a href="#"> HOME </a> > <a href="#"> 분야별정보 </a> > <a href="#"> 복지 </a> > <a href="#"> 저소득복지 </a> > <a href="#"> 긴급지원 </a> </p>
+        </div> <!-- sub_nav end -->
+      </div> <!-- main_center1 end -->
+      <div class="main_center1">
+        <div class="accordion_wrap">
+          <div class="accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="accordion_tilie">
+              분야별정보 <img src="img/sub_next.png" alt="화살표"> <img src="img/sub_next2.png" alt="화살표">
+            </div> <!-- accordion_tilie -->
+            <ul class="accordion_list">
+              <li> <a href="#"> 어르신 </a> </li>
+              <li> <a href="#"> 장애인 </a> </li>
+              <li> <a href="#"> 여성 </a> </li>
+              <li> <a href="#"> 청년 </a> </li>
+              <li> <a href="#"> 아동 </a> </li>
+              <li> <a href="#"> 지역사회보장협의회 </a> </li>
+            </ul>
+          </div> <!-- accordion_box -->
+          <div class="accordion_box">
+            <div class="accordion_tilie">
+              저소득복지 <img src="img/sub_next.png" alt="화살표"> <img src="img/sub_next2.png" alt="화살표">
+            </div> <!-- accordion_tilie -->
+            <ul class="accordion_list">
+              <li> <a href="#"> 국민기초생활지원 </a> </li>
+              <li> <a href="#"> 한부모가족지원 </a> </li>
+              <li> <a href="#"> 긴급지원 </a> </li>
+              <li> <a href="#"> 경기도형긴급복지(무한돌봄) </a> </li>
+              <li> <a href="#"> 용인시무한돌봄센터 </a> </li>
+              <li> <a href="#"> 푸드뱅크 </a> </li>
+            </ul>
+          </div> <!-- accordion_box -->
+          <div class="accordion_box">
+            <div class="accordion_tilie">
+              <a href="http://www.bokjiro.go.kr/nwel/bokjiroMain.do" target="_blank"> 복지로 </a>
+            </div> <!-- accordion_tilie -->
+          </div> <!-- accordion_box -->
+          <div class="accordion_box">
+            <div class="accordion_tilie">
+              보훈대상자 지원 <img src="img/sub_next.png" alt="화살표"> <img src="img/sub_next2.png" alt="화살표">
+            </div> <!-- accordion_tilie -->
+            <ul class="accordion_list">
+              <li> <a href="#"> 보훈명예 수당안내 </a> </li>
+              <li> <a href="#"> 참전명예 수당안내 </a> </li>
+              <li> <a href="#"> 사망위로금 지급안내 </a> </li>
+            </ul>
+          </div> <!-- accordion_box -->
+            <div class="accordion_box">
+              <div class="accordion_tilie">
+                사회복지시설 <img src="img/sub_next.png" alt="화살표"> <img src="img/sub_next2.png" alt="화살표">
+              </div> <!-- accordion_tilie -->
+              <ul class="accordion_list">
+                <li> <a href="#"> 처인구 </a> </li>
+                <li> <a href="#"> 기흥구 </a> </li>
+                <li> <a href="#"> 수지구 </a> </li>
+              </ul>
+            </div> <!-- accordion_box -->
+            <div class="accordion_box">
+              <div class="accordion_tilie">
+                장사관련정보 <img src="img/sub_next.png" alt="화살표"> <img src="img/sub_next2.png" alt="화살표">
+              </div> <!-- accordion_tilie -->
+              <ul class="accordion_list">
+                <li> <a href="#"> 장사관련인/허가 </a> </li>
+                <li> <a href="#"> 장사공고게시판 </a> </li>
+              </ul>
+            </div> <!-- accordion_box -->
+          </div> <!-- accordion_box end -->
+        </div> <!-- accordion_wrap end -->
+        <div class="sub_text">
+          <img src="img/sub_con1.jpg" alt="본문">
+          <img src="img/sub_con2.jpg" alt="담당">
+        </div>
+
+        <form class="" action="index.html" method="post">
+          <fieldset>
+            <h4> 현재 페이지에서 제공하는 정보에 만족하십니까? </h4>
+              <input type="radio" name="b" value="" id="b1">
+              <label for="b1"> 매우만족 </label>
+              <input type="radio" name="b" value="" id="b2">
+              <label for="b2"> 만족 </label>
+              <input type="radio" name="b" value="" id="b3">
+              <label for="b3"> 보통 </label>
+              <input type="radio" name="b" value="" id="b4">
+              <label for="b4"> 불만족 </label>
+              <input type="radio" name="b" value="" id="b5">
+              <label for="b5"> 매우불만족 </label>
+              <br>
+              <input type="text" name="" value="" id="data_text">
+              <button type="button" name="button" id="data_clear">평가완료</button>
+          </fieldset>
+        </form>
+      </div> <!-- main_center2 end -->
+    </div> <!-- contents end -->
+
+    <div id="footer_wrap1"> <!-- 바로가기 영역 -->
+      <div class="family_site">
+        <div class="family family1">
+          <p>부서/직속기관/사업소</p>
+          <button type="button" name="button" id="go1"> <img src="img/go.png" alt="바로가기 버튼1"> </button>
+          <select class="go_list go_list1" name="">
+            <option value=""> 용인라이브 </a> </option>
+            <option value=""> <a href="#"> 포토갤러리 </a> </option>
+            <option value=""> <a href="#"> 용인소식지 </a> </option>
+            <option value=""> <a href="#"> 용인SNS톡 </a> </option>
+            <option value=""> <a href="#"> 용인스마트시티 </a> </option>
+            <option value=""> <a href="#"> 용인시 블로그 </a> </option>
+            <option value=""> <a href="#"> 용인시 페이스북 </a> </option>
+          </select>
+      </div> <!-- family1 end -->
+
+      <div class="family family2">
+        <p>구청/주민센터/주민자치센터</p>
+        <button type="button" name="button" id="go2"> <img src="img/go.png" alt="바로가기 버튼2"> </button>
+        <select class="go_list go_list2" name="">
+            <option value=""> <a href="#"> 시·도 홈페이지 </a> </option>
+            <option value=""> <a href="#"> 자치구 · 군 </a> </option>
+            <option value=""> <a href="#"> 자치구 · 군 의회 </a> </option>
+        </select>
+        </div> <!-- family2 end -->
+
+        <div class="family family3">
+          <p>관련사이트</p>
+          <button type="button" name="button" id="go3"> <img src="img/go.png" alt="바로가기 버튼3"> </button>
+          <select class="go_list go_list3" name="">
+            <option value=""> <a href="#"> 국제자매도시 </a> </option>
+            <option value=""> <a href="#"> 직속기관 · 사업소 </a> </option>
+            <option value=""> <a href="#"> 시 관련 홈페이지 </a> </option>
+            <option value=""> <a href="#"> 유관기관 및 타기관 </a> </option>
+          </select>
+        </div> <!-- family3 end -->
+      </div> <!-- family_site end -->
+
+      <div id="footer_wrap2"> <!-- 푸터 영역 -->
+        <div class="footer">
+          <ul class="footer_text">
+            <li> <a href="#"> 개인정보처리방침 </a> </li>
+            <li>|</li>
+            <li> <a href="#"> 저작권정책 </a> </li>
+            <li>|</li>
+            <li> <a href="#"> 영상정보처리기기운영관리방침 </a> </li>
+            <li>|</li>
+            <li> <a href="#"> 뷰어다운로드 </a> </li>
+            <li>|</li>
+            <li> <a href="#"> 사이트맵 </a> </li>
+            <li>|</li>
+            <li> <a href="#"> 이메일무단수집거부 </a> </li>
+          </ul>
+          <p>[17019] 경기도 용인시 처인구 중부대로 1199(삼가동)<br>
+          COPYRIGHT(C) YONGIN CITY. ALL RIGHTS RESERVED.<br>
+          과학기술정보통신부 WEB ACCESSIBILITY 마크(웹 접근성 품질인증 마크)
+          </p>
+
+          <span>민원안내콜센터 : 1577-1122<br>
+          문자상담 : 09:00 ~ 18:00<br>
+          대표번호 : 031-324-2114</span>
+        </div> <!-- footer end -->
+      </div> <!-- footer_wrap2 end -->
+  </body>
+</html>

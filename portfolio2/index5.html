@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <script type="text/javascript" src="https://code.jquery.com/jquery-3.5.1.js"></script>
+    <script src="script/jquery-ui-1.10.3.custom.min.js"></script>
+    <script src="script/script2.js"></script>
+    <title>아이맘 아동병원 반응형 완성</title>
+    <style media="screen">
+    #wrap{width: 100%; display: table;}
+    #header{width: 100%; height: 150px;} /* 로고 + 메뉴 + 서브 */
+      .top_header{width: 1200px; height: 100px; margin: 0 auto;}
+      .logo{width: 250px; height: 100px; margin-left: 475px; float: left;}
+      .utility_wrap{width: 132px; height: 28px; float: right; margin-top: 36px;}
+      .util > li{width: 66px; height: 28px; border: 1px solid #b7b7b7; box-sizing: border-box; float: left; text-align: center; line-height: 28px;
+            font-family: 'NanumSquareRound'; font-size: 11pt; font-weight: 600; letter-spacing: 0.01px; transition: all 0.2s;}
+       .util{border-right: none;}
+       .util > li:hover{background: #e1e1e1;}
+      .menu_wrap{width: 100%; height: 50px; background: #eeeeee; font-family: 'RIDIBatang';}
+      .menu{width: 1200px; height: 50px; background: #eeeeee; margin: 0 auto; position: relative;}
+        .gnb > li{width: 200px; height: 50px; float: left; font-size: 22px; font-weight: 800; text-align: center; line-height: 50px; letter-spacing: 2px;}
+      .sub_wrap{width: 100%; display: table; overflow: hidden; background: #fff; position: absolute; z-index: 150; display: none;}
+      .sub{width: 1200px; display: table; overflow: hidden; margin: 0 auto;}
+      .gnb1{float: left;}
+        .gnb1 > li{width: 200px; height: 50px; text-align: center; line-height: 50px;
+                   font-size: 19px; letter-spacing: 0.1px; transition: all 0.2s;}
+        .gnb1 > li >a{width: 100%; display: block;}
+        .gnb1 > li:hover{background: #f7941d; color: #fff;}
+
+    #banner_wrap{width: 100%; height: 743px; margin-bottom: 150px; position: relative; overflow: hidden;} /* 배너 + 베너 버튼 */
+    .banner{width: 1903px; height: 743px; margin: 0 auto; position: absolute; top: 0; left: 50%; transform: translateX(-50%); z-index: 100; overflow: hidden;}
+    .banner_list > li{float: left;}
+    .banner_list > li > img{width: 100%;}
+    .banner_list{width: 9600px; height: 743px; margin-left: -1920px;}
+      .bullet{width: 940px; height: 40px; position: absolute; bottom: 26px; left: 50%; transform: translateX(-50%); z-index: 100;}
+        .bullet > li{width: 180px; height: 40px; float: left; margin-right: 10px; text-align: center; background: #cccccc;
+                        line-height: 40px; cursor: pointer; font-family: 'ChosunilboNM'; font-size: 16pt; color: #fff; letter-spacing: 0.1px; transition: all 0.3s; font-weight: 500;}
+        .bullet > li.here{background: #f7941d;}
+        .bullet > li:last-child{margin-right: 0;}
+
+    #contents1{width: 100%; height: 600px; background: darksalmon; margin-bottom: 150px;}
+      .contents1_left_con{width: 50%; height: 600px; background: #22ade4; float: left; transition: all 0.2s;}
+      .contents1_right_con{width: 50%; height: 600px; float: right; background-image: url(images/bg_img1.jpg);}
+      .left_con{width: 100%; height: 50%; margin: 15% auto; text-align: center; color: #fff; transition: all 0.2s; display: none;}
+        .left_con > h6{font-family: 'ChosunilboNM'; font-size: 30pt; margin-bottom: 40px;} /* 질병 설명 title */
+        .left_con > p{font-family: 'RIDIBatang'; font-size: 19pt; line-height: 35px; letter-spacing: 0.1px;} /* 질병 설명 text */
+        .left_con > h4{width: 180px; height: 55px; font-family: 'ChosunilboNM'; font-size: 20pt; letter-spacing: 0.1px; border: 2px solid #fff; line-height: 55px;
+                       margin: 90px auto 0 auto; font-weight: 700; transition: all 0.2s;} /* 예약 click */
+        .left_con > h4:hover{color: #fdc689; border: 2px solid #fdc689;}
+        .left_con > h4 > a{width: 182px; height: 57px; display: block;}
+      .right_con_wrap{width: 400px; height: 400px; overflow: hidden; margin: 100px auto; color: #fff;}
+      .right_con{width: 180px; height: 180px; float: left; border: 4px solid #fff; box-sizing: border-box; cursor: pointer;
+                 text-align: center; font-family: 'ChosunilboNM'; font-size: 32px; line-height: 40px; font-weight: 600; padding-top: 50px; transition: all 0.2s;}
+      .right_con:first-child{margin: 0 40px 40px 0; line-height: 180px; padding: 0;}
+      .right_con:nth-child(3){margin-right: 40px;}
+      .right_con_wrap > div.on{color: #fdc689; border: 4px solid #fdc689;}
+      .contents1_left_con > div.on{display: block;}
+      /* 글자 두줄은 height값 안주고 padding 값 똑같이 줘서 맞춤 */
+
+    #contents2{width: 100%; height: 500px; margin-bottom: 150px;} /* 고객센터 + 지도 영역 */
+      .contents2_left_con{width: 50%; height: 500px; float: left;} /* 고객센터 이미지 */
+      .contents2_right_con{width: 50%; height: 500px; float: right;} /* 지도 */
+
+    #footer{width: 100%; height: 244px; background: #ababab;}
+      .footer_top_wrap{width: 100%; height: 60px; background: #9e9e9e;}
+      .footer_top{width: 330px; height: 60px; margin: 0 auto;}
+        .footer_top > li{float: left; font-family: 'NanumSquareRoundR'; font-size: 14pt; line-height: 60px; color: #fff; font-weight: 500; margin-right: 15px;}
+        .footer_top > li:last-child{margin-right: 0;}
+        .footer_top > li:hover > a{text-decoration: underline;}
+      .footer_bottom_wrap{width: 1200px; height: 184px; margin: 0 auto;}
+        .footer_logo{width: 163px; height: 59; padding: 25px 0; box-sizing: border-box; margin: 0 auto;}
+        .footer_logo > img{width: 163px; height: 59px; margin: 0 auto;}
+        .footer_bottom_wrap > p{text-align: center; font-family: 'NanumSquareRoundR'; font-size: 10pt; font-weight: 500; letter-spacing: 0.01px; color: #fff; line-height: 16px;}
+
+    #pop_wrap{width: 400px; height: 500px; background: #f7941d; position: absolute; top: 250px; left: 50%; transform: translateX(-50%); z-index: 1000;}
+    .pop{width: 400px; height: 470px; background-image: url(images/pop.jpg)}
+    .pop_bottom{width: 400px; height: 30px; color: #fff; font-family: 'NanumSquareRoundR';}
+    .pop_bottom > input{width: 18px; height: 18px; background: #fff; float: left; margin-top: 8px; margin-left: 175px;}
+    .pop_bottom > label{float: left; line-height: 30px; font-size: 13pt; letter-spacing: 1px; font-weight: 700; margin-left: 5px;}
+    #close{margin-right: 4px; float: right; color: #fff;background: #f7941d; font-family: 'NanumSquareRoundR'; font-weight: 700; font-size: 13pt; letter-spacing: 0.3px; line-height: 30px;}
+    #close:hover{color: #333;}
+
+    /* 반응형 */
+    #m_wrap{width: 780px; display: table; overflow: hidden; margin: 0 auto; position: relative; display: none;}
+    #m_header{width: 780px; height: 76px; margin: 0 auto; padding: 10px 0; box-sizing: border-box;}
+      .m_util_wrap{width: 780px; height: 56px;}
+      .m_logo{width: 155px; height: 56px; margin-left: 50%; transform: translateX(-50%); float: left;}
+      button#m_menu_button{width: 26px; height: 56px; float: right; margin-right: 20px; background: transparent; position: relative;}
+      .m_sub_menu_wrap{width: 290px; height: 100%; background: #f6f6f6; position: absolute; top: 76px; right: -290px; z-index: 100; font-family: 'SCDream3'; font-size: 15pt; font-weight: 600; letter-spacing: 0.1px; color: #333;}
+      .m_accordion_box{width: 290px; display: table; overflow: hidden;} /* 서브메뉴 제목 + 목록 틀 */
+      .m_accordion_title{width: 290px; height: 60px; background: #f6f6f6; line-height: 60px; padding-left: 20px; border-bottom: 1px solid #e4e4e4; box-sizing: border-box; cursor: pointer;}
+      .m_sub_accordion_list{width: 290px; display: table; overflow: hidden; display: none;}
+      .m_sub_accordion_list > li{width: 290px; height: 50px; background: #f6f6f6; line-height: 50px; border-bottom: 1px solid #ededed; font-size: 12pt; color: #666;}
+      .m_sub_accordion_list > li > a{width: 290px; height: 100%; display: block; padding-left: 20px; box-sizing: border-box;}
+      .m_sub_accordion_list > li:hover > a{background: #fff;}
+      .m_sub_menu > li{width: 145px; height: 60px; background: #ebebeb; float: left; line-height: 60px; padding-left: 20px; box-sizing: border-box;}
+      .m_sub_menu > li > a{width: 145px; height: 60px; display: block;}
+      .m_sub_menu > li:hover > a{text-decoration: underline;}
+    #m_slide{width: 780px; height: 300px; margin: 0 auto 20px auto; position: relative; overflow: hidden;}
+      .m_slide_list{width: 3900px; height: 300px;}
+      .m_slide_list > li{float: left; position: absolute; top: 0; left: 0; z-index: 50;}
+    #m_con1{width: 780px; height: 400px; background-image: url('m_img/img.jpg'); margin: 0 auto 20px auto;}
+      .m_bu_con{border: 4px solid #fff; box-sizing: border-box; text-align: center; font-size: 24pt; font-family: 'ChosunilboNM'; color: #fff; font-weight: 800; line-height: 40px;}
+        .m_bu_con > a{width: 100%; height: 100%; display: block;}
+        .m_bu_con > a > h1{width: 352px; height: 162px; padding-top: 40px; box-sizing: border-box;}
+        .m_bu_left1 > a > h1{padding-top: 60px; box-sizing: border-box;}
+      .m_bu_list_left{width: 390px; height: 400px; float: left;}
+      .m_bu_left1{width: 360px; height: 170px; margin: 20px 10px 10px 20px;}
+      .m_bu_left2{width: 360px; height: 170px; margin: 20px 10px 10px 20px;}
+      .m_bu_list_right{width: 390px; height: 400px; float: left;}
+      .m_bu_right1{width: 360px; height: 170px; margin: 20px 20px 10px 10px;}
+      .m_bu_right2{width: 360px; height: 170px; margin: 20px 20px 10px 10px;}
+    #m_con2{width: 780px; height: 315px; background-image: url('m_img/con1.jpg'); margin: 0 auto 20px auto;}
+    #m_con3{width: 780px; height: 300px; background-image: url('m_img/con2.jpg'); margin: 0 auto 20px auto;}
+    #m_con4{width: 780px; height: 300px; margin: 0 auto 20px auto;}
+      iframe{float: left;}
+      .con4_right{width: 240px; height: 300px; background-image: url('m_img/con3.jpg'); float: left;}
+    #m_footer{width: 780px; height: 144px; background: navy; margin: 0 auto; font-family: 'NanumSquareRoundR'; color: #fff;} /* 모바일 푸터 */
+      .m_footer_top{width: 780px; height: 30px; background: #9e9e9e;} /* 모바일 상단 푸터 */
+      .m_footer_list{font-size: 11pt; font-weight: 500; letter-spacing: 0.1px; margin-left: 50%; transform: translateX(-50%); width: 290px; height: 30px;}
+        .m_footer_list > li{float: left; margin-right: 10px; line-height: 30px;}
+        .m_footer_list > li > a{display: block;}
+        .m_footer_list > li:last-child{margin-right: 0;}
+      .m_footer_bottom{width: 780px; height: 114px; background: #ababab;} /* 모바일 하단 푸터 */
+      .m_footer_logo{width: 780px; height: 62px; margin: 0 auto; padding: 10px 0; box-sizing: border-box;}
+        .m_footer_logo > a{width: 116px; height: 42px; display: block; margin: 0 auto;}
+        .m_footer_bottom > p{text-align: center; font-size: 10pt; font-weight: 500;}
+
+    :focus{outline: 0;}
+
+    @media screen and (max-width:780px) {
+      #wrap{display:none;}
+      #m_wrap{display:block;}
+      }
+
+    </style>
+    <script type="text/javascript">
+      $(document).ready(function(){
+        var here = 0;
+        var duration = 300; /* 시간은 추후 수정을 위해서 변수 사용 */
+        var timer = 0; /* 0을 넣는건 변수 초기화 */
+        var $slideList = $('.banner_list > li');
+        var slideLength = $slideList.length;
+
+        $('.menu').on('mouseenter', function(){
+          $('.sub_wrap').fadeIn(100)
+        });
+        $('.menu_wrap').on('mouseleave', function(){
+          $('.sub_wrap').fadeOut(100)
+        });
+        $('#close').on('click', function(){
+          $('#pop_wrap').fadeOut(100)
+        });
+
+        $slideList.each(function(index){ /* each 대체해라 index를  */
+          $(this).attr('data-index', index); /* slideList의 index (숫자를 받아와서) -> data-index ('몇번째'라는 문자로 인식을 해줌) */
+        }); // slideList end
+
+        $('.bullet > li').each(function(index){ /* bullet 안의 li each 대체해라 index를 */
+          $(this).on('click', function(){ /* 일단 배너가 돌아가는 도중에 내가 불릿을 눌러도 오류가 나지 않게끔 멈추게 만들어야함, (슬라이드 멈추기-슬라이드 이동-슬라이드 재시작) */
+            window.clearInterval(timer); /* 슬라이드 멈추기: 작업창에서 슬라이드를 멈춰라 (여기서 window는 생략 가능) */
+            /* 일단 컴퓨터한테 불릿의 개수를 알려줘야함 (4보다 크면 다시 돌아가라고) 반복문으로 작업 */
+            for (var i=0; i < slideLength; i++) { /* i는 0부터 시작, i < slideLength -> i는 slideLength의 개수보다 작아야하며, i++ -> i는 1씩 증가, 변수는 위에다 적어도 상관없음 */
+              var $item = $('.banner_list > li:nth-child(1)');  /* 슬라이드 이동 */
+                if ($item.attr('data-index') == index){ /* 위에 $('.bullet > li').each(function(index)를 클릭했을때 */
+                  break; /* 아무것도 동작하지 않고 끝남 */
+                }else{
+                  here++; /* here을 1씩 증가 */
+                    if (here >= 5) here = 0; /* 5보다 크면 0으로 돌아가게 해주세요, else 동작이 없으면 {} 생략하고 그냥 적어줌 */
+                    $item.appendTo('.banner_list'); /* 배너 안의 li 첫번째 요소를 뒤에다 붙여라 */
+                }
+            } // 슬라이드 이동 end
+            $('.bullet > li').removeClass('here')
+             .eq(here).addClass('here'); /* eq가 nth-child처럼 쓸 수 있는것 */
+             /* runSlide(); 슬라이드 재시작은 일시정지 버튼을 따로 만들었을 경우만 적고, 전체 mouseenter 효과를 사용한 경우는 생략 */
+          }); // bullet > li click end
+        }); // bullet > li end
+
+        runSlide(); /* 동작을 실행하라는 의미 */
+        function runSlide(){ // runSlide라고 하는걸 진행 시켜 라는 이름 지칭 (임의로 이름을 준 것)
+          timer = window.setInterval(function(){
+            here++; /* here을 1씩 증가, 위에서 적어준 내용을 배너에 똑같이 줘야 배너가 움직일때 불릿 색깔도 변하게 됨 */
+              if (here >= 5) here = 0; /* 5보다 크면 0으로 돌아가게 해주세요, else 동작이 없으면 {} 생략하고 그냥 적어줌 */
+              $('.bullet > li').removeClass('here').eq(here).addClass('here'); /* eq가 nth-child처럼 쓸 수 있는것 */
+            $('.banner_list').animate({marginLeft:'-3840px'}
+            , duration, function(){
+            $(this).find('li:first-child').appendTo(this);
+            $(this).css('margin-left','-1920px');
+          }) // banner animate end
+          }, 4000);
+        } // function runSlide end
+
+        $('.bullet').on('mouseenter', function(){
+          clearInterval(timer);
+        }).on('mouseleave', function(){
+          runSlide();
+        }); // bullet에 mouseenter, mouseleave 시 슬라이드 정지 및 동작
+
+        $('.right_con').on('click', function(){
+          $('.on').removeClass('on');
+          $('.left_con').removeClass('on');
+          $(this).addClass('on');
+          $('.'+$(this).attr('data-con')).addClass('on');
+        }); // right_con을 click 시 on 값 변경
+
+        // 반응형
+        setInterval(function(){
+          $('.m_slide_list').find('li:first-child').fadeOut(300, function(){
+            $(this).appendTo('.m_slide_list');
+            $(this).fadeIn(300);
+          }); /* animate end */
+        }, 3500); /* setInterval end */
+
+        $('#m_menu_button').click(function(){
+          $(this).toggleClass('open'); // toggleClass 안썼을때는 remove 씀 (수동과 자동의 차이)
+          if($(this).hasClass('open')){
+            $('.m_sub_menu_wrap').animate({right:'0'}, 200);
+            $(this).find('img').attr('src','m_img/menu2.png')
+            }else{
+             $('.m_sub_menu_wrap').animate({
+             right:'-290px'}, 200);
+             $(this).find('img').attr('src','m_img/menu.png')
+             }
+         });
+
+         $('.m_accordion_title').on('click', function(){ /* 아코디언 타이틀 클릭 시 서브 메뉴 나타남 */
+           if($(this).is('.active') == true){
+             $('.active').removeClass('active').next().slideUp(0);
+           }else{
+             $('.active').removeClass('active').next().slideUp(0);
+             $(this).addClass('active').next().slideDown(0);
+           }
+         });
+
+      }); // document end
+    </script>
+  </head>
+  <body>
+    <div id="wrap">
+      <div id="header">
+        <div class="top_header">
+          <div class="logo">
+            <a href="#"> <img src="images/logo.png" alt="로고"> </a>
+          </div> <!-- logo end -->
+          <div class="utility_wrap">
+            <ul class="util">
+              <li> <a href="#">로그인</a> </li>
+              <li> <a href="#">회원가입</a> </li>
+            </ul> <!-- util end -->
+          </div> <!-- utility_wrap end -->
+        </div> <!-- top_header end -->
+
+        <div class="menu_wrap">
+          <div class="menu">
+            <ul class="gnb">
+              <li> <a href="#"> 병원소개 </a> </li>
+              <li> <a href="#"> 진료안내 </a> </li>
+              <li> <a href="#"> 웰베이비 클리닉 </a> </li>
+              <li> <a href="#"> 클리닉 </a> </li>
+              <li> <a href="#"> 의학정보 </a> </li>
+              <li> <a href="#"> 커뮤니티 </a> </li>
+            </ul> <!-- gnb end -->
+          </div> <!-- menu end -->
+
+          <div class="sub_wrap">
+            <div class="sub">
+              <ul class="gnb1">
+                <li> <a href="#">인사말</a> </li>
+                <li> <a href="#">시설 안내</a> </li>
+                <li> <a href="#">전화번호</a> </li>
+                <li> <a href="#">오시는 길</a> </li>
+              </ul> <!-- gnb1 end -->
+              <ul class="gnb1">
+                <li> <a href="#">의료진 소개</a> </li>
+                <li> <a href="#">진료시간/일정</a> </li>
+                <li> <a href="#">진료절차</a> </li>
+                <li> <a href="#">병문안 안내</a> </li>
+                <li> <a href="#">증명서 발급 안내</a> </li>
+                <li> <a href="#">비급여 항목 고지</a> </li>
+              </ul> <!-- gnb1 end -->
+              <ul class="gnb1">
+                <li> <a href="#">예방접종</a> </li>
+                <li> <a href="#">소아 종합 검진</a> </li>
+                <li> <a href="#">학생 검진</a> </li>
+                <li> <a href="#">영유아 검진</a> </li>
+              </ul> <!-- gnb1 end -->
+              <ul class="gnb1">
+                <li> <a href="#">아토피</a> </li>
+                <li> <a href="#">알레르기/천식</a> </li>
+                <li> <a href="#">저신장</a> </li>
+                <li> <a href="#">성조숙증</a> </li>
+              </ul> <!-- gnb1 end -->
+              <ul class="gnb1">
+                <li> <a href="#">의학뉴스</a> </li>
+                <li> <a href="#">예방접종</a> </li>
+                <li> <a href="#">육아정보 및 소아질환</a> </li>
+              </ul> <!-- gnb1 end -->
+              <ul class="gnb1">
+                <li> <a href="#">공지사항</a> </li>
+                <li> <a href="#">상담 게시판</a> </li>
+                <li> <a href="#">아이맘 갤러리</a> </li>
+                <li> <a href="#">채용 안내</a> </li>
+              </ul> <!-- gnb1 end -->
+            </div> <!-- sub end -->
+          </div> <!-- sub_wrap end -->
+        </div> <!-- menu_wrap end -->
+
+      </div> <!-- header end -->
+      <div id="banner_wrap">
+        <div class="banner">
+          <ul class="banner_list">
+            <li><img src="images/slide5.jpg" alt="배너5"></li>
+            <li><img src="images/slide1.jpg" alt="배너1"></li>
+            <li><img src="images/slide2.jpg" alt="배너2"></li>
+            <li><img src="images/slide3.jpg" alt="배너3"></li>
+            <li><img src="images/slide4.jpg" alt="배너4"></li>
+          </ul> <!-- banner_list end -->
+        </div> <!-- banner end -->
+        <ul class="bullet"> <!-- 배너 버튼 -->
+          <li class="here">아이를 위한 병원</li>
+          <li>소아청소년과 전문</li>
+          <li>최고의 의료서비스</li>
+          <li>가족같은 병원</li>
+          <li>편안함을 주는 병원</li>
+        </ul> <!-- bullet end -->
+      </div> <!-- banner_wrap end -->
+
+      <div id="contents1"> <!-- 클릭하면 나오는 상세 내용 -->
+        <div class="contents1_left_con">
+          <div class="left_con on main_con1">
+            <h6>예방접종</h6>
+            <p>어떤 병과 관련 항원을 이용하여
+            <br>사람에게서 병은 발생하지 않으면서
+            <br>방어 능력을 만들어 주는 수단입니다.</p>
+            <h4> <a href="#"> 예약하기 </a> </h4>
+          </div>
+          <div class="left_con main_con2">
+            <h6>영유아 발달 종합검진</h6>
+            <p>생후 10개월~24개월의 아기를 대상으로
+            <br>질병예방과 발달 및 성장에 관련한 종합검진을 실시하여
+            <br>영유아기 신체적, 정신적 건강을 종합적으로 점검 관리합니다.</p>
+            <h4> <a href="#"> 예약하기 </a> </h4>
+          </div>
+          <div class="left_con main_con3">
+            <h6>소아 종합검진</h6>
+            <p>생후 만 2세~만 7세의 아동을 대상으로
+            <br>질병 및 위험인자를 조기에 발견하여 예방과 치료하며
+            <br>신체적, 정신적 건강을 종합적으로 점검 관리합니다.</p>
+            <h4> <a href="#"> 예약하기 </a> </h4>
+          </div>
+          <div class="left_con main_con4">
+            <h6>영유아 검진</h6>
+            <p>우리 아이의 건강한 성장과 발달을 위한
+            <br>연령별 건강검진을 시행하고 있습니다.</p>
+            <h4> <a href="#"> 예약하기 </a> </h4>
+          </div>
+        </div> <!-- contents1_left_con end -->
+        <div class="contents1_right_con">
+          <div class="right_con_wrap">
+            <div data-con="main_con1" class="right_con on r_con1">
+              예방접종
+            </div>
+            <div data-con="main_con2" class="right_con r_con2">
+              영유아발달<br>종합검진
+            </div>
+            <div data-con="main_con3" class="right_con r_con3">
+              소아<br>종합검진
+            </div>
+            <div data-con="main_con4" class="right_con r_con4">
+              영유아<br>검진
+            </div>
+          </div> <!-- right_con_wrap end -->
+        </div> <!-- contents1_right_con end -->
+      </div> <!-- contents1 end -->
+
+      <div id="contents2">
+        <div class="contents2_left_con"> <!-- 고객센터 이미지 -->
+          <img src="images/call.jpg" alt="고객센터">
+        </div> <!-- contents2_left_con end -->
+        <div class="contents2_right_con"> <!-- 지도 첨부 -->
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3259.837188757734!2d126.87216471598393!3d35.21052418030683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35718ddc37ff4acf%3A0xe0b28a5f3a005aa!2z7JWE7J2066eY7JWE64-Z67OR7JuQ!5e0!3m2!1sko!2skr!4v1592392716869!5m2!1sko!2skr"
+          width="100%" height="500" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        </div> <!-- contents2_right_con end -->
+      </div> <!-- contents2 end -->
+
+      <div id="footer">
+        <div class="footer_top_wrap">
+          <ul class="footer_top">
+            <li> <a href="#">병원소개</a> </li>
+            <li>|</li>
+            <li> <a href="#">이용약관</a> </li>
+            <li>|</li>
+            <li> <a href="#">개인정보 취급방침</a> </li>
+          </ul> <!-- footer_top end -->
+        </div> <!-- footer_top_wrap end -->
+        <div class="footer_bottom_wrap">
+          <div class="footer_logo">
+            <a href="#"> <img src="images/footer_logo.png" alt="푸터 로고"> </a>
+          </div> <!-- footer_logo end -->
+          <p>대표전화 062-220-8000
+            <br>광주광역시 북구 하서로 400 (양산동 235) 아이맘아동병원
+            <br>Copyright© I - MOM CHILDREN&ADOLESCENT'S HOSPITAL. ALL rights reserved.</p>
+        </div> <!-- footer_bottom_wrap end -->
+      </div> <!-- footer end -->
+
+      <div id="pop_wrap">
+        <div class="pop">
+        </div>
+        <div class="pop_bottom">
+          <input type="checkbox" name="f1" value="" id="b1"> <!-- input type을 checkbox로 만들게 되면 다중 선택 가능한 체크 박스가 만들어짐 -->
+          <label for="b1"> 하루동안 보지 않음 </label>
+        <button type="button" name="button" id="close">[닫기]</button>
+        </div> <!-- pop_bottom end -->
+      </div> <!-- pop_wrap end -->
+    </div> <!-- wrap end -->
+
+    <!-- 반응형 -->
+    <div id="m_wrap">
+      <div id="m_header">
+        <div class="m_util_wrap">
+          <div class="m_logo">
+            <a href="#"> <img src="m_img/logo.png" alt="모바일 로고"> </a>
+          </div> <!-- m_logo end -->
+          <button type="button" name="button" id="m_menu_button" class="m_menu_button"> <img src="m_img/menu.png" alt="모바일 메뉴"> </button>
+        </div> <!-- m_util_wrap end -->
+        <div class="m_sub_menu_wrap">
+          <div class="m_accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="m_accordion_title">
+              병원소개
+            </div> <!-- m_accordion_tilie -->
+            <ul class="m_sub_accordion_list">
+              <li> <a href="#"> 인사말 </a> </li>
+              <li> <a href="#"> 시설 안내 </a> </li>
+              <li> <a href="#"> 전화번호 </a> </li>
+              <li> <a href="#"> 오시는 길 </a> </li>
+            </ul>
+          </div> <!-- m_accordion_box -->
+          <div class="m_accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="m_accordion_title">
+              진료안내
+            </div> <!-- m_accordion_tilie -->
+            <ul class="m_sub_accordion_list">
+              <li> <a href="#"> 의료진 소개 </a> </li>
+              <li> <a href="#"> 진료시간/일정 </a> </li>
+              <li> <a href="#"> 진료절차 </a> </li>
+              <li> <a href="#"> 병문안 안내 </a> </li>
+              <li> <a href="#"> 증명서 발급 안내 </a> </li>
+              <li> <a href="#"> 비급여 항목 고지 </a> </li>
+            </ul>
+          </div> <!-- m_accordion_box -->
+          <div class="m_accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="m_accordion_title">
+              웰베이비 클리닉
+            </div> <!-- m_accordion_tilie -->
+            <ul class="m_sub_accordion_list">
+              <li> <a href="#"> 예방접종 </a> </li>
+              <li> <a href="#"> 소아 종합 검진 </a> </li>
+              <li> <a href="#"> 학생 검진 </a> </li>
+              <li> <a href="#"> 영유아 검진 </a> </li>
+            </ul>
+          </div> <!-- m_accordion_box -->
+          <div class="m_accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="m_accordion_title">
+              클리닉
+            </div> <!-- m_accordion_tilie -->
+            <ul class="m_sub_accordion_list">
+              <li> <a href="#"> 아토피 </a> </li>
+              <li> <a href="#"> 알레르기/천식 </a> </li>
+              <li> <a href="#"> 저신장 </a> </li>
+              <li> <a href="#"> 성조숙증 </a> </li>
+            </ul>
+          </div> <!-- m_accordion_box -->
+          <div class="m_accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="m_accordion_title">
+              의학정보
+            </div> <!-- m_accordion_tilie -->
+            <ul class="m_sub_accordion_list">
+              <li> <a href="#"> 의학뉴스 </a> </li>
+              <li> <a href="#"> 예방접종 </a> </li>
+              <li> <a href="#"> 육아정보 및 소아질환 </a> </li>
+            </ul>
+          </div> <!-- m_accordion_box -->
+          <div class="m_accordion_box"> <!-- 타이틀 + 목록 감싸는 틀 -->
+            <div class="m_accordion_title">
+              커뮤니티
+            </div> <!-- m_accordion_tilie -->
+            <ul class="m_sub_accordion_list">
+              <li> <a href="#"> 공지사항 </a> </li>
+              <li> <a href="#"> 상담 게시판 </a> </li>
+              <li> <a href="#"> 아이맘 갤러리 </a> </li>
+              <li> <a href="#"> 채용 안내 </a> </li>
+            </ul>
+          </div> <!-- m_accordion_box end -->
+            <ul class="m_sub_menu">
+              <li> <a href="#"> 로그인 </a> </li>
+              <li> <a href="#"> 회원가입 </a> </li>
+            </ul>
+        </div> <!-- m_sub_menu_wrap end -->
+      </div> <!-- m_header end -->
+      <div id="m_slide">
+        <ul class="m_slide_list">
+          <li> <img src="m_img/banner2.jpg" alt="모바일 배너2"> </li>
+          <li> <img src="m_img/banner3.jpg" alt="모바일 배너3"> </li>
+          <li> <img src="m_img/banner4.jpg" alt="모바일 배너4"> </li>
+          <li> <img src="m_img/banner5.jpg" alt="모바일 배너5"> </li>
+          <li> <img src="m_img/banner1.jpg" alt="모바일 배너1"> </li>
+        </ul>
+      </div> <!-- m_slide end -->
+      <div id="m_con1">
+        <div class="m_bu_list_left">
+          <div class="m_bu_con m_bu_left1">
+            <a href="#"> <h1>예방접종</h1> </a>
+          </div>
+          <div class="m_bu_con m_bu_left2">
+            <a href="#"> <h1>영유아 발달<br>종합검진</h1> </a>
+          </div>
+        </div> <!-- m_bu_list_left end -->
+        <div class="m_bu_list_right">
+          <div class="m_bu_con m_bu_right1">
+            <a href="#"> <h1>소아<br>종합검진</h1> </a>
+          </div>
+          <div class="m_bu_con m_bu_right2">
+            <a href="#"> <h1>영유아<br>검진</h1> </a>
+          </div>
+        </div> <!-- m_bu_list_right end -->
+      </div> <!-- m_con1 end -->
+      <div id="m_con2">
+      </div> <!-- m_con2 end -->
+      <div id="m_con3">
+      </div> <!-- m_con3 end -->
+      <div id="m_con4">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3259.837188757734!2d126.87216471598393!3d35.21052418030683!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x35718ddc37ff4acf%3A0xe0b28a5f3a005aa!2z7JWE7J2066eY7JWE64-Z67OR7JuQ!5e0!3m2!1sko!2skr!4v1592392716869!5m2!1sko!2skr"
+        width="540px" height="300px" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe>
+        <div class="con4_right">
+        </div>
+      </div> <!-- m_con4 end -->
+      <div id="m_footer">
+        <div class="m_footer_top">
+          <ul class="m_footer_list">
+            <li> <a href="#"> 병원소개 </a> </li>
+            <li> | </li>
+            <li> <a href="#"> 이용약관 </a> </li>
+            <li> | </li>
+            <li> <a href="#"> 개인정보 취급방침 </a> </li>
+          </ul>
+        </div> <!-- m_footer_top end -->
+        <div class="m_footer_bottom">
+          <div class="m_footer_logo">
+            <a href="#"> <img src="m_img/footer.png" alt="푸터로고"> </a>
+          </div>
+          <p>
+          대표전화 062-220-8000<br>
+          광주광역시 북구 하서로 400 (양산동 235) 아이맘아동병원<br>
+          Copyright© I - MOM CHILDREN&ADOLESCENT'S HOSPITAL. ALL rights reserved.</p>
+        </div> <!-- m_footer_bottom end -->
+      </div> <!-- m_footer end -->
+    </div> <!-- m_wrap end -->
+  </body>
+</html>

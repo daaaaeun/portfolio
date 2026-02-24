@@ -1,0 +1,21 @@
+#footer_wrap1{width: 100%; height: 70px; background: #cccccc; font-family: 'NanumSquareRoundR';} /* 홈페이지 바로가기 + 푸터 영역 */
+.family_site{width: 1400px; height: 70px; margin: 0 auto;}
+.family{font-size: 14pt; font-weight: 600; line-height: 70px; float: left;}
+.family1{width: 220px; height: 70px; position: relative;}
+.family2{width: 270px; height: 70px; margin-left: 70px; position: relative;}
+.family3{width: 260px; height: 70px; margin-left: 70px; position: relative;}
+  .family > p{float: left;}
+  .family > button{background: transparent; margin-left: 10px;}
+  button#go3{margin-left: 45px;}
+select.go_list1{width: 160px; position: absolute; left: 0; top: 20px;}
+select.go_list2{width: 210px; position: absolute; left: 0; top: 20px;}
+select.go_list3{width: 120px; position: absolute; left: 0; top: 20px;}
+select.go_list{display: none;}
+
+#footer_wrap2{width: 100%; height: 226px; background: #565656; color: #fff; font-family: 'NanumSquareRoundR'; letter-spacing: 0.1px;}
+.footer{width: 1400px; height: 226px; margin: 0 auto;}
+.footer_text{width: 1400px; height: 100px;}
+.footer_text > li{float: left; font-size: 12pt; margin-right: 10px; line-height: 100px;}
+.footer_text > li:first-child{color: #ffd200;}
+.footer > p{font-size: 11pt; line-height: 25px;}
+.footer > span{font-size: 11pt; line-height: 25px; float: right; margin-top: -75px;}

@@ -1,0 +1,59 @@
+@font-face{
+font-family: "SCDream3";
+src: url("../font/SCDream3.eot") format('embedded-opentype'),
+url("../font/SCDream3.ttf") format("woff"),
+url("../font/SCDream3.woff") format('truetype');
+}
+@font-face{
+font-family: "NanumSquareRoundR";
+src: url("../font/NanumSquareRoundR.eot") format('embedded-opentype'),
+url("../font/NanumSquareRoundR.ttf") format("woff"),
+url("../font/NanumSquareRoundR.woff") format('truetype');
+}
+
+#contents1{width: 1200px; height: 710px; margin: 50px auto 30px auto;} /* 판매순위 top 10 */
+.top_contents{width: 1200px; height: 100%; z-index: 500; padding-top: 30px; box-sizing: border-box;}
+.tt{padding-top: 20px; box-sizing: border-box;} /* 판매순위 top 10 위 여백 */
+.tb{margin-top: 40px; float: left;} /* 판매순위 top 10 아래 여백 */
+.t_box1{margin-left: 0;}
+.t_box4{margin-right: 0;}
+
+.tcon1{width: 210px; display: table; overflow: hidden; margin-right: 36px; float: left;}
+  .tcon1 > img{width: 209px; height: 209px; border: 1px solid #eeeeee;}
+  .tcon1 > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 10px; /* 판매순위10 글자 */
+                          font-family: 'NanumSquareRoundR'; font-size: 10pt; line-height: 20px; text-align: right;}
+  .tcon1:hover > img{opacity: 0.7;}
+.tcon2{width: 210px; display: table; overflow: hidden; margin-right: 36px; float: left;}
+  .tcon2 > img{width: 209px; height: 209px; border: 1px solid #eeeeee;}
+  .tcon2 > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 10px; /* 판매순위10 글자 */
+                          font-family: 'NanumSquareRoundR'; font-size: 10pt; line-height: 20px; text-align: right;}
+  .tcon2:hover > img{opacity: 0.7;}
+  .top_contents > p{font-family: 'SCDream3'; font-size: 11pt; text-align: center; font-weight: 900;}
+  .top_contents > p > b{font-family: 'SCDream3'; font-size: 20pt;}
+.t_box5{margin-right: 0;}
+.t_box10{margin-right: 0;}
+.line{opacity: 0.1; width: 1200px; height: 3px;}
+
+#contents2{width: 1200px; height: 710px; margin: 50px auto 50px auto;} /* 3개월간 판매순위 top 10 */
+.bottom_contents{width: 1200px; height: 100%; padding-top: 30px; box-sizing: border-box;}
+.bt{padding-top: 20px; box-sizing: border-box;} /* 판매순위 top 10 위 여백 */
+.bb{margin-top: 40px; float: left;} /* 판매순위 top 10 아래 여백 */
+.b_box1{margin-left: 0;}
+.b_box4{margin-right: 0;}
+
+.bcon1{width: 210px; display: table; overflow: hidden; margin-right: 36px; float: left;}
+  .bcon1 > img{width: 209px; height: 209px; border: 1px solid #eeeeee;}
+  .bcon1 > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 10px; /* 판매순위10 글자 */
+                          font-family: 'NanumSquareRoundR'; font-size: 10pt; line-height: 20px; text-align: right;}
+  .bcon1:hover > img{opacity: 0.7;}
+.bcon2{width: 210px; display: table; overflow: hidden; margin-right: 36px; float: left;}
+  .bcon2 > img{width: 209px; height: 209px; border: 1px solid #eeeeee;}
+  .bcon2 > figcaption{width: 210px; display: table; overflow: hidden; float: left; margin-top: 10px; /* 판매순위10 글자 */
+                          font-family: 'NanumSquareRoundR'; font-size: 10pt; line-height: 20px; text-align: right;}
+  .bcon2:hover > img{opacity: 0.7;}
+  .bottom_contents > p{font-family: 'SCDream3'; font-size: 11pt; text-align: center; font-weight: 900;}
+  .bottom_contents > p > b{font-family: 'SCDream3'; font-size: 20pt;}
+.b_box5{margin-right: 0;}
+.b_box10{margin-right: 0;}
+
+.clear{clear: both;}

@@ -1,0 +1,57 @@
+@font-face{
+  font-family: "SCDream3";
+  src: url("../font/SCDream3.eot") format('embedded-opentype'),
+  url("../font/SCDream3.ttf") format("woff"),
+  url("../font/SCDream3.woff") format('truetype');
+}
+@font-face{
+  font-family: "NanumSquareRoundR";
+  src: url("../font/NanumSquareRoundR.eot") format('embedded-opentype'),
+  url("../font/NanumSquareRoundR.ttf") format("woff"),
+  url("../font/NanumSquareRoundR.woff") format('truetype');
+}
+@font-face{
+  font-family: "GyeonggiTitle_Light";
+  src: url("../font/GyeonggiTitle_Light.eot") format('embedded-opentype'),
+  url("../font/GyeonggiTitle_Light.ttf") format("woff"),
+  url("../font/GyeonggiTitle_Light.woff") format('truetype');
+}
+@font-face{
+  font-family: "BMHANNAAir";
+  src: url("../font/BMHANNAAir.eot") format('embedded-opentype'),
+  url("../font/BMHANNAAir.ttf") format("woff"),
+  url("../font/BMHANNAAir.woff") format('truetype');
+}
+
+#contents{width: 100%; display: table; overflow: hidden;}
+.background_box{width: 100%; height: 200px; background: #dae3e7;}
+.main_center1{width: 1400px; height: 200px; margin: -132px auto 0 auto; font-family: 'SCDream3'; color: #fff;} /* 중앙 틀 1 */
+.con_main_title{width: 200px; height: 200px; background: #002872; font-size: 30pt; font-weight: 700; line-height: 55px; letter-spacing: 1px; text-align: center; padding-top: 50px; box-sizing: border-box; float: left;}
+.con_sub_title{width: 1200px; height: 160px; background: #0a3584; float: left; font-size: 30pt; font-weight: 700; letter-spacing: 1px; padding: 50px 25px 0 25px; box-sizing: border-box;}
+.sns_icon{float: right; margin-top: 10px;} /* sns 틀 */
+.sub_nav{width: 1200px; height: 40px; background: #002872; font-size: 11pt; letter-spacing: 1px; font-weight: 600; float: left; line-height: 40px; padding-left: 25px; box-sizing: border-box;}
+.main_center2{width: 1400px; display: table; overflow: hidden; margin: 0 auto; font-family: 'SCDream3';} /* 중앙 틀 2 */
+.accordion_wrap{width: 200px; display: table; overflow: hidden; float: left;} /* 서브메뉴 전체 틀 */
+.accordion_box{width: 200px; display: table; overflow: hidden;} /* 서브메뉴 제목 + 목록 틀 */
+.accordion_tilie{width: 200px; display: table; overflow: hidden; float: left; border: 1px solid #ced9df; box-sizing: border-box; color: #333;
+  padding: 15px 15px; font-size: 12pt; font-weight: 600; letter-spacing: 0.1px; cursor: pointer; border-top-width: 0; position: relative; transition: all 0.1s;} /* 서브메뉴 제목 */
+.accordion_tilie > a{width: 100%; height: 100%; display: block;}
+.accordion_tilie > img{margin-top: 8px; position: absolute; right: 15px;}
+.accordion_tilie:hover{background: #002872; color: #fff; border: #002872; font-weight: 500;}
+.accordion_tilie > img:nth-child(2){opacity: 0;}
+.accordion_list{width: 200px; display: table; overflow: hidden; font-weight: 600; color: #333; background: #dae3e7; display: none; font-size: 11pt; transition: all 0.1s;} /* 서브메뉴 목록 */
+.accordion_list > li{height: 50px; line-height: 50px;}
+.accordion_list > li > a{width: 100%; height: 100%; display: block; padding: 0 15px; box-sizing: border-box;}
+.accordion_list > li:hover > a{color: #002872}
+.sub_text{width: 1200px; display: table; overflow: hidden; float: left;} /* 서브메뉴 목록 안의 내용 */
+.sub_text > img:first-child{margin-bottom: 50px;}
+form{width: 1400px; display: table; overflow: hidden; margin: 0 auto; font-family: 'SCDream3';} /* 평가 틀 */
+fieldset{width: 1200px; display: table; overflow: hidden; float: right; border: 1px solid #ced9df; box-sizing: border-box; margin-top: 20px; padding: 19px 24px; margin-bottom: 60px; color: #333;}
+h4{font-size: 15pt; font-weight: 700; margin-bottom: 15px;}
+label{margin-right: 50px; font-size: 12pt; font-weight: 600;}
+input#data_text{width: 607px; height: 25px; border: 1px solid #ced9df; margin-top: 15px; font-family: 'SCDream3'; font-size: 11pt; font-weight: 700;}
+button#data_clear{width: 125px; height: 46px; background: #002872; color: #fff; font-weight: 600; font-size: 14pt; font-family: 'SCDream3'; letter-spacing: 1px; margin-top: -35px; float: right; transition: all 0.2;}
+button#data_clear:hover{background: #002262;}
+
+:focus{outline: 0;} /* 테두리 제거 */
+.clear{clear: both;}

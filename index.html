@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="utf-8" />
+    <title>강다은 포트폴리오</title>
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="text/javascript" src="script/jquery-3.1.1.js"></script>
+    <script type="text/javascript" src="script/snowfall.min.js"></script> <!-- 벚꽃 스크립트 -->
+    <script type="text/javascript" src="script/snowfall.jquery.min.js"></script> <!-- 벚꽃 스크립트 -->
+    <script type="text/javascript" src="script/sticker.min.js"></script> <!-- 스티커 스크립트 -->
+    <script type="text/javascript" src="script/script.js"></script>
+    <style>
+    </style>
+    <script type="text/javascript">
+    </script>
+  </head>
+
+  <body> <!-- ★id값을 주는 이유는 a태그에 id값을 적으면 해당 id값으로 화면이 이동하는 성질이 있기 때문에 id값을 지정해줌 -->
+    <div id="header">
+      <div class="menu_wrap">
+        <ul class="menu">
+          <li><a href="#page1" class="here">Home</a></li>
+          <li><a href="#page2">Introduce</a></li>
+          <li><a href="#page3">Web Design</a></li>
+          <li><a href="#page4">End</a></li>
+        </ul><!--menu  end  -->
+      </div><!--  menu_wrap end-->
+    </div><!--  header end-->
+
+    <div class="page" id="page1"> <img src="img/main.jpg" alt="메인">
+      <h4>안녕하세요. <br>웹 디자이너 강다은입니다.</h4>
+    </div> <!-- page1 end -->
+
+    <div class="page" id="page2"> <img src="img/sub.jpg" alt="서브">
+      <div class="sticker art"></div>
+      <div class="content">
+        <div class="text">
+          <h1>About me</h1>
+        <br>
+        <p>1996년생, 강다은
+           <br>010-4933-1367
+           <br>daaaeun01@gmail.com
+        </p>
+      </div> <!-- text end -->
+      <div class="skill">
+        <h1>Skill</h1>
+        <br>
+        <p>#HTML  #CSS  #JavaScript  #Ps  #Ai</p>
+      </div> <!-- skill end -->
+    </div> <!-- content end -->
+  </div> <!-- page2 end -->
+
+    <div class="page" id="page3">
+  <img src="img/sub2.jpg" alt="서브">
+
+  <div class="contents1">
+    <!-- 왼쪽 이미지 -->
+    <div class="web_view">
+      <a href="portfolio4/index1.html" target="_blank" id="webLink">
+        <img src="img/web7.jpg" alt="웹 미리보기" id="webImg">
+      </a>
+    </div>
+    <!-- 오른쪽 탭 -->
+    <ul class="web_tab">
+      <li class="active"
+          data-img="img/web7.jpg"
+          data-link="portfolio4/index1.html">
+        방탈출 홈페이지
+      </li>
+      <li data-img="img/web1.jpg"
+          data-link="portfolio1/index1.html">
+        장난감 홈페이지
+      </li>
+      <li data-img="img/web3.jpg"
+          data-link="portfolio2/index1.html">
+        아동병원 홈페이지
+      </li>
+      <li data-img="img/web5.jpg"
+          data-link="portfolio3/index1.html">
+        용인시청 홈페이지
+      </li>
+    </ul>
+  </div>
+</div>
+
+    <div class="page" id="page4"> <img src="img/sub3.jpg" alt="서브">
+      <h4>감사합니다 :D</h4>
+    </div> <!-- page5 end -->
+
+    <ul id="toc"> <!-- a태그의 link를 div id 값과 연결 시킴, span태그는 그냥 위에서 위치 확인용으로 넣음 -->
+      <li><a href="#page1" class="here"><span>page1</span></a></li>
+      <li><a href="#page2"><span>page2</span></a></li>
+      <li><a href="#page3"><span>page3</span></a></li>
+      <li><a href="#page4"><span>page4</span></a></li>
+    </ul>
+  </body>
+  </html>
